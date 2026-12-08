@@ -1052,3 +1052,46 @@ img {
     align-items: center;
   }
 }
+
+/* =============================================
+   Projects grid (Dec 2026 update)
+   ============================================= */
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+.project-card--featured {
+  grid-column: 1 / -1;
+  border-color: rgba(192, 120, 92, 0.35);
+}
+.project-card__header {
+  gap: 0.75rem;
+}
+.project-card__links {
+  margin-left: auto;
+  display: flex;
+}
+.project-card__status {
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-hover);
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem;
+}
+.projects__more {
+  margin-top: 1.75rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+.projects__more a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 768px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
